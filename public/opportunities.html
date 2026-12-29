@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opportunities | Hunexa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">HUNEXA</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="student.html">Student</a>
+      <a class="active" href="opportunities.html">Opportunities</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap wide">
+    <div class="page-heading">
+      <p class="eyebrow">BUSINESS SPACE</p>
+      <h1>Share an opportunity</h1>
+      <p>Businesses and startups can add internships, projects and career opportunities for students.</p>
+    </div>
+
+    <section class="form-card">
+      <h2 class="card-heading">Post a new opportunity</h2>
+      <form id="opportunityForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="companyName">Business / startup name</label>
+            <input id="companyName" type="text" placeholder="Enter organisation name" required>
+          </div>
+          <div class="field">
+            <label for="opportunityTitle">Opportunity title</label>
+            <input id="opportunityTitle" type="text" placeholder="e.g. Web Development Intern" required>
+          </div>
+          <div class="field">
+            <label for="opportunityType">Opportunity type</label>
+            <select id="opportunityType" required>
+              <option value="">Select type</option>
+              <option>Internship</option>
+              <option>Project</option>
+              <option>Career Opportunity</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="opportunityLevel">Suitable experience level</label>
+            <select id="opportunityLevel" required>
+              <option value="">Select level</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+          <div class="field full-width">
+            <label for="requiredSkills">Required skills</label>
+            <input id="requiredSkills" type="text" placeholder="e.g. HTML, CSS, JavaScript" required>
+            <small>Separate skills with commas.</small>
+          </div>
+          <div class="field full-width">
+            <label for="opportunityDescription">Description</label>
+            <textarea id="opportunityDescription" rows="4" placeholder="Describe the opportunity and expected work." required></textarea>
+          </div>
+        </div>
+        <button class="button" type="submit">Post Opportunity</button>
+        <p id="opportunityMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="listing-section">
+      <div class="section-heading left">
+        <p class="eyebrow">EXPLORE</p>
+        <h2>Available opportunities</h2>
+        <p>These sample opportunities help demonstrate Hunexa's matching feature.</p>
+      </div>
+      <div id="allOpportunityList" class="opportunity-grid"></div>
+    </section>
+  </main>
+
+  <footer>© 2026 Hunexa · Where Talent Meets Opportunity</footer>
+</body>
+</html>
